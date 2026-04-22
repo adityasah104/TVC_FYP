@@ -1,0 +1,33 @@
+{
+  "aggregate": {
+    "mode_accuracy": 1.0,
+    "mode_f1_weighted": 1.0,
+    "vm_mae_pu": 0.0049528540745181985,
+    "vm_rmse_pu": 0.007510567234132382,
+    "va_mae_degrees": 0.1618111719864439,
+    "shunt_accuracy": 1.0,
+    "pf_residual_mean": 0.025623903734477486,
+    "vm_violation_rate": 0.04461942257217848,
+    "n_test_scenarios": 127,
+    "nan_vm_predictions": 0,
+    "nan_pf_residuals": 0
+  },
+  "per_case": {
+    "case30": {
+      "mode_accuracy": 1.0,
+      "vm_mae_pu": 0.004952854063457216,
+      "pf_residual_mean": 0.025623903734477486,
+      "n_scenarios": 127
+    }
+  },
+  "confusion_matrix": [
+    [
+      109,
+      0
+    ],
+    [
+      0,
+      18
+    ]
+  ]
+}
